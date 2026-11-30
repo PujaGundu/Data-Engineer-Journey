@@ -1,0 +1,17 @@
+[
+  {
+    "name": "Puja",
+    "score": 80.0,
+    "passed": true
+  },
+  {
+    "name": "Ravi",
+    "score": 45.0,
+    "passed": false
+  },
+  {
+    "name": "Meena",
+    "score": 90.0,
+    "passed": true
+  }
+]
